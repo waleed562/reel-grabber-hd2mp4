@@ -1,0 +1,4 @@
+project_id = "kugezmycjokpinnsrvzy"
+
+[functions.ig-resolve]
+verify_jwt = false
